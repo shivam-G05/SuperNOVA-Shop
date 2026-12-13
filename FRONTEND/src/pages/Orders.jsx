@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import { asyncgetmyorders } from "../store/actions/orderAction";
+import { formatPrice } from "../lib/format";
 import "./Orders.css";
 
 const Orders = () => {
@@ -65,10 +66,6 @@ const Orders = () => {
     });
   };
 
-  const formatPrice = (amount, currency = "INR") => {
-    const symbols = { USD: "$", INR: "₹", EUR: "€" };
-    return `${symbols[currency] || currency} ${amount.toFixed(2)}`;
-  };
 
   // Show loading while checking auth
   if (authLoading || loading) {

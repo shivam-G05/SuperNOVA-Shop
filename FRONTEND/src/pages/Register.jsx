@@ -3,6 +3,7 @@ import { useNavigate, Link, Navigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "./Register.css";
 import axios from 'axios';
+import { API_BASE } from "../config";
 
 const Register = () => {
   const navigate = useNavigate();
@@ -83,7 +84,7 @@ const Register = () => {
     setLoading(true);
 
     try {
-      const response = await axios.post(`https://api.shivamg.me/api/auth/register`, {
+      const response = await axios.post(`${API_BASE}/api/auth/register`, {
         username: formData.username,
         email: formData.email,
         password: formData.password,

@@ -1,5 +1,6 @@
 import axios from "axios";
-const BASE_URL = "https://api.shivamg.me/api/products";
+import { API_BASE } from "../../config";
+const BASE_URL = `${API_BASE}/api/products`;
 
 export const addReview=async(productId,rating,comment)=>{
     try{

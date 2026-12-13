@@ -3,13 +3,15 @@ const {z}=require("zod");
 const axios=require('axios');
 
 const searchProduct = tool(async({ query, token }) => {
-    console.log("search product called with data:", { query, token });
-    const response = await axios.get(`https://api.shivamg.me/api/products?q=${query}`, {
+    console.log("search product called with query:", query);
+    const response = await axios.get(`https://api.shivamg.me/api/products?q=${encodeURIComponent(query)}&limit=5`, {
         headers: {
             Authorization: `Bearer ${token}`
         }
     })
-    return JSON.stringify(response.data);
+    // keep the payload small for the model: only what it needs to answer / add to cart
+    const items = (response.data?.data || []).map((p) => ({ id: p._id, title: p.title, category: p.category, price: p.price, stock: p.stock }));
+    return JSON.stringify(items);
 }, {
     name: "searchProduct",
     description: "Search for products based on a query",

@@ -27,7 +27,7 @@
 /* ==================== MAIN CONTAINER ==================== */
 .seller-dashboard {
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--primary-bg) 0%, #1a2332 100%);
+  background: transparent;
   margin: 0;
   padding: 2rem;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;

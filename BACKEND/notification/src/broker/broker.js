@@ -42,10 +42,15 @@ async function subscribeToQueue(queueName, callback) {
     });
 
     channel.consume(queueName, async (msg) => {
-        if (msg !== null) {
+        if (msg === null) return;
+        try {
             const data = JSON.parse(msg.content.toString());
             await callback(data);
             channel.ack(msg);
+        } catch (err) {
+            // never let one bad message crash the whole service; drop it instead of re-queueing forever
+            console.error('Consumer error on', queueName, '-', err.message);
+            channel.nack(msg, false, false);
         }
     })
 

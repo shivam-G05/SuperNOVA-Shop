@@ -1,79 +1,107 @@
-import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
+import { Link, NavLink } from "react-router-dom";
+import { gsap } from "gsap";
+import { ShoppingCart, PackageSearch, LayoutDashboard, Store, UserRound, LogIn, UserPlus, Home } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
-import "./Header.css"; 
+import "./Header.css";
+
+const NavItem = ({ to, icon: Icon, children, onClick, end }) => (
+  <NavLink to={to} end={end} onClick={onClick} className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}>
+    {Icon && <Icon size={16} strokeWidth={2.2} />}
+    <span>{children}</span>
+  </NavLink>
+);
 
 const Header = () => {
   const { user, loading } = useAuth();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const headerRef = useRef(null);
+  const isSeller = user?.role === "seller";
 
-  const toggleMenu = () => {
-    setMenuOpen(!menuOpen);
-  };
+  const closeMenu = () => setMenuOpen(false);
 
-  const closeMenu = () => {
-    setMenuOpen(false);
-  };
+  // Glass effect once the page is scrolled
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
-  if (loading) {
-    return (
-      <header className="header">     
-        <nav className="nav">   
-          <Link to="/" className="nav-link">Home</Link>
-        </nav>    
-      </header>
-    );
-  }
+  // Entrance animation
+  useEffect(() => {
+    if (!headerRef.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+    const ctx = gsap.context(() => {
+      gsap.from(".brand, .nav-link, .header-actions > *", {
+        y: -18, opacity: 0, duration: 0.7, ease: "power3.out", stagger: 0.05, delay: 0.1,
+      });
+    }, headerRef);
+    return () => ctx.revert();
+  }, []);
+
+  // Lock body scroll while the drawer is open
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? "hidden" : "";
+    return () => { document.body.style.overflow = ""; };
+  }, [menuOpen]);
 
   return (
-    <header className="header">
-      {/* Hamburger Menu Button - Only visible on mobile */}
-      <button 
-        className="hamburger-btn" 
-        onClick={toggleMenu}
-        aria-label="Toggle menu"
-        aria-expanded={menuOpen}
-      >
-        <span className={`hamburger-line ${menuOpen ? 'open' : ''}`}></span>
-        <span className={`hamburger-line ${menuOpen ? 'open' : ''}`}></span>
-        <span className={`hamburger-line ${menuOpen ? 'open' : ''}`}></span>
-      </button>
-
-      <nav className={`nav ${menuOpen ? 'nav-open' : ''}`}>   
-        <Link to="/" className="nav-link" onClick={closeMenu}>Home</Link>
-        
-        {/* Show Login/Register only if NOT logged in */}
-        {!user && (
-          <>
-            <Link to="/login" className="nav-link" onClick={closeMenu}>Login</Link>
-            <Link to="/register" className="nav-link" onClick={closeMenu}>Register</Link>
-          </>
-        )}
-        
-        <Link to="/cart" className="nav-link" onClick={closeMenu}>Cart</Link>
-        <Link to="/order" className="nav-link" onClick={closeMenu}>Orders</Link>
-        
-        {user && (
-          <>
-            <Link to="/seller/dashboard" className="nav-link" onClick={closeMenu}>Seller Dashboard</Link>
-            <Link to="/sell" className="nav-link" onClick={closeMenu}>Sell Products</Link>
-          </>
-        )}
-      </nav>
-
-      {/* Profile icon - Always visible on the right when logged in */}
-      {user && (
-        <Link to="/profile" className="profile-icon-link" aria-label="Profile">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-          </svg>
+    <header className={`header${scrolled ? " scrolled" : ""}`} ref={headerRef}>
+      <div className="header-inner">
+        <Link to="/" className="brand" onClick={closeMenu} aria-label="SuperNOVA Shop home">
+          <span className="brand-star" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path d="M32 4l7 21 21 7-21 7-7 21-7-21-21-7 21-7z" fill="url(#bg)" /><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#22d3ee" /><stop offset="1" stopColor="#a855f7" /></linearGradient></defs></svg>
+          </span>
+          <span className="brand-text">Super<b>NOVA</b></span>
         </Link>
-      )}
 
-      {/* Overlay for mobile menu */}
-      {menuOpen && <div className="menu-overlay" onClick={closeMenu}></div>}
+        <nav className={`nav${menuOpen ? " nav-open" : ""}`} aria-label="Main navigation">
+          <NavItem to="/" end icon={Home} onClick={closeMenu}>Home</NavItem>
+          <NavItem to="/cart" icon={ShoppingCart} onClick={closeMenu}>Cart</NavItem>
+          <NavItem to="/order" icon={PackageSearch} onClick={closeMenu}>Orders</NavItem>
+          {isSeller && (
+            <>
+              <NavItem to="/seller/dashboard" icon={LayoutDashboard} onClick={closeMenu}>Dashboard</NavItem>
+              <NavItem to="/sell" icon={Store} onClick={closeMenu}>Sell</NavItem>
+            </>
+          )}
+          {!loading && !user && (
+            <div className="nav-auth-mobile">
+              <NavItem to="/login" icon={LogIn} onClick={closeMenu}>Login</NavItem>
+              <NavItem to="/register" icon={UserPlus} onClick={closeMenu}>Register</NavItem>
+            </div>
+          )}
+        </nav>
+
+        <div className="header-actions">
+          {!loading && !user && (
+            <>
+              <Link to="/login" className="btn-ghost">Login</Link>
+              <Link to="/register" className="btn-glow">Get started</Link>
+            </>
+          )}
+          {user && (
+            <Link to="/profile" className="profile-icon-link" aria-label="Profile" title={user.username || "Profile"}>
+              <UserRound size={20} />
+            </Link>
+          )}
+          <button
+            className={`hamburger-btn${menuOpen ? " is-open" : ""}`}
+            onClick={() => setMenuOpen((o) => !o)}
+            aria-label="Toggle menu"
+            aria-expanded={menuOpen}
+          >
+            <span className="hamburger-line" />
+            <span className="hamburger-line" />
+            <span className="hamburger-line" />
+          </button>
+        </div>
+      </div>
+
+      {menuOpen && <div className="menu-overlay" onClick={closeMenu} />}
     </header>
   );
-}
+};
 
 export default Header;

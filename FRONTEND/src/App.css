@@ -1,7 +1,2 @@
-*{
-  margin: 0%;
-  padding: 0%;
-}
-
-
-
+/* App shell */
+.app-main { position: relative; width: 100%; }

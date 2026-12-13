@@ -3,6 +3,7 @@ import { useNavigate, Link, Navigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "./Login.css";
 import axios from "axios";
+import { API_BASE } from "../config";
 const Login = () => {
   const navigate = useNavigate();
   const { user, login } = useAuth();
@@ -62,7 +63,7 @@ const Login = () => {
     
 try {
   const res = await axios.post(
-    "https://api.shivamg.me/api/auth/login",
+    `${API_BASE}/api/auth/login`,
     {
       username: formData.username,
       email: formData.email,
@@ -156,10 +157,6 @@ try {
             </div>
             {errors.password && <p className="error">{errors.password}</p>}
           </div>
-
-          <p className="forgot-password" onClick={() => navigate("/forgot-password")}>
-            Forgot Password?
-          </p>
 
           <button type="submit" className="login-btn" disabled={loading}>
             {loading ? "Logging in..." : "Login"}

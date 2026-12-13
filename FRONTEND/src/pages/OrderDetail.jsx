@@ -7,6 +7,7 @@ import {
   asynccancelorder,
   asyncupdateorderaddress,
 } from "../store/actions/orderAction";
+import { formatPrice } from "../lib/format";
 import "./OrderDetail.css";
 
 const OrderDetail = () => {
@@ -142,10 +143,6 @@ const OrderDetail = () => {
     });
   };
 
-  const formatPrice = (amount, currency = "INR") => {
-    const symbols = { USD: "$", INR: "₹", EUR: "€" };
-    return `${symbols[currency] || currency} ${amount.toFixed(2)}`;
-  };
 
   if (loading) {
     return (

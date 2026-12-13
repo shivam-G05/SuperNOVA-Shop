@@ -1,6 +1,7 @@
 import axios from 'axios';
+import { API_BASE } from "../../config";
 
-const BASE_URL = `https://api.shivamg.me/api/seller/dashboard`;
+const BASE_URL = `${API_BASE}/api/seller/dashboard`;
 
 /* ===============================
    Get seller dashboard metrics

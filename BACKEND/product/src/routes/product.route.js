@@ -24,6 +24,9 @@ router.get("/", productController.getProducts);
 router.get("/seller",createAuthMiddleware([ "seller" ]), productController.getProductsBySeller);
 
 
+//GET-api/products/search?q=...  (must be declared before '/:id')
+router.get('/search',productController.searchProducts);
+
 //GET-api/products/:id
 
 
@@ -38,5 +41,4 @@ router.delete('/:id',createAuthMiddleware(["seller"]),productController.deletePr
 //POST-reviews
 router.post('/:id/reviews',createAuthMiddleware(["user","seller"]),productController.addReview);
 router.get('/:id/reviews',productController.getReviewsForProduct);
-router.get('/search',productController.searchProducts);
 module.exports = router;

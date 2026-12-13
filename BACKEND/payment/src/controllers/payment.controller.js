@@ -25,7 +25,8 @@ async function createPayment(req, res) {
 
         const price = orderResponse.data.order.totalPrice;
 
-        const order = await razorpay.orders.create(price);
+        // Razorpay expects the smallest currency unit (paise), our order total is in rupees
+        const order = await razorpay.orders.create({ amount: Math.round(price.amount * 100), currency: price.currency });
 
         const payment = await paymentModel.create({
             order: orderId,
@@ -45,7 +46,8 @@ async function createPayment(req, res) {
             currency: price.currency,
             username: req.user.username,
         })
-        return res.status(201).json({ message: 'Payment initiated', payment });
+        // key_id is the public (publishable) Razorpay key - safe to hand to the browser
+        return res.status(201).json({ message: 'Payment initiated', payment, key: process.env.RAZORPAY_KEY_ID });
 
     } catch (err) {
         console.log(err);
@@ -97,6 +99,20 @@ async function verifyPayment(req, res) {
 
 
         await publishToQueue("PAYMENT_SELLER_DASHBOARD.PAYMENT_UPDATED", payment)
+        // tell the order service the order is paid -> CONFIRMED
+        await publishToQueue("PAYMENT_ORDER.PAYMENT_COMPLETED", { orderId: payment.order, paymentId: payment.paymentId })
+
+        // Empty the paid items out of the user's cart (best effort - the payment itself already succeeded)
+        try {
+            const token = req.cookies?.token || req.headers?.authorization?.split(' ')[ 1 ];
+            const auth = { headers: { Authorization: `Bearer ${token}` } };
+            const orderRes = await axios.get("https://api.shivamg.me/api/orders/" + payment.order, auth);
+            const items = orderRes.data.order?.items || [];
+            await Promise.all(items.map((i) =>
+                axios.delete("https://api.shivamg.me/api/cart/items/" + i.product, auth).catch(() => null)));
+        } catch (cartErr) {
+            console.error('Could not clear cart after payment:', cartErr.message);
+        }
 
         res.status(200).json({ message: 'Payment verified successfully', payment });
 

@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
 import { CreditCard, CheckCircle, XCircle, Loader } from 'lucide-react';
 import { useParams } from "react-router-dom";
+import { API_BASE } from "../config";
 import './PaymentIntegration.css';
 
 const PaymentIntegration = () => {
   const {id}=useParams()
-  const [orderId, setOrderId] = useState('');
+  // the order id comes from the URL (/payment/:id) - no need for the user to retype it
+  const orderId = id;
   const [loading, setLoading] = useState(false);
   const [paymentStatus, setPaymentStatus] = useState(null);
   
@@ -37,7 +39,7 @@ const PaymentIntegration = () => {
         return;
       }
 
-      const res = await fetch(`https://api.shivamg.me/api/payments/create/${orderId}`,
+      const res = await fetch(`${API_BASE}/api/payments/create/${orderId}`,
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -47,13 +49,13 @@ const PaymentIntegration = () => {
 
       if (!res.ok) throw new Error('Failed to create payment');
 
-      const { payment } = await res.json();
+      const { payment, key } = await res.json();
 
       const options = {
-        key: import.meta.env.VITE_RAZORPAY_KEY_ID,
+        key: key || import.meta.env.VITE_RAZORPAY_KEY_ID,
         amount: payment.price.amount,
         currency: payment.price.currency,
-        name: 'Your Company Name',
+        name: 'SuperNOVA Shop',
         description: `Payment for Order #${orderId}`,
         order_id: payment.razorpayOrderId,
         handler: async (response) => {
@@ -86,7 +88,7 @@ const PaymentIntegration = () => {
     setLoading(true);
 
     try {
-      const res = await fetch(`https://api.shivamg.me/api/payments/verify`,
+      const res = await fetch(`${API_BASE}/api/payments/verify`,
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -125,21 +127,9 @@ const PaymentIntegration = () => {
         </div>
 
         <h2>Payment Gateway</h2>
-        <p className="subtitle">Enter your order ID to proceed
-          <br></br>
-          <br></br>
-          YOUR ORDER ID: {id}
+        <p className="subtitle">
+          Order <strong>#{id}</strong>
         </p>
-
-        
-
-        <input
-          type="text"
-          placeholder="Enter Order ID"
-          value={orderId}
-          onChange={(e) => setOrderId(e.target.value)}
-          disabled={loading}
-        />
 
         <button onClick={initiatePayment} disabled={loading}>
           {loading ? <Loader className="spin" /> : <CreditCard />}
