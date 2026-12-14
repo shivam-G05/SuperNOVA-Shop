@@ -22,7 +22,7 @@
 /* ==================== MAIN CONTAINER ==================== */
 .profile-container {
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--profile-bg-primary) 0%, #1a2332 100%);
+  background: transparent;
   padding: 2rem;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   color: var(--profile-text-primary);

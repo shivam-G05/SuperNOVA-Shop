@@ -1,8 +1,9 @@
 import axios from 'axios';
+import { API_BASE } from "../../config";
 
 export const asyncaddtocart=async(product_id,product_qty)=>{
     try{
-        const res=await axios.post(`https://api.shivamg.me/api/cart/items`,{
+        const res=await axios.post(`${API_BASE}/api/cart/items`,{
             productId:product_id,
             qty:product_qty,
             
@@ -17,7 +18,7 @@ export const asyncaddtocart=async(product_id,product_qty)=>{
 
 export const asyncgetcartitems=async()=>{
     try{
-        const res=await axios.get(`https://api.shivamg.me/api/cart`,{
+        const res=await axios.get(`${API_BASE}/api/cart`,{
             withCredentials:true
         });
         return(res.data.cart.items);
@@ -28,7 +29,7 @@ export const asyncgetcartitems=async()=>{
 
 export const asyncupdatecartitems=async(product_id,product_quantity)=>{
     try{
-        const res=await axios.patch( `https://api.shivamg.me/api/cart/items/${product_id}`,{
+        const res=await axios.patch( `${API_BASE}/api/cart/items/${product_id}`,{
             qty:product_quantity
         },{
             withCredentials:true
@@ -42,7 +43,7 @@ export const asyncupdatecartitems=async(product_id,product_quantity)=>{
 
 export const asyncdeletecartitem=async(product_id)=>{
     try{
-        const res=await axios.delete(`https://api.shivamg.me/api/cart/items/${product_id}`,{
+        const res=await axios.delete(`${API_BASE}/api/cart/items/${product_id}`,{
             withCredentials:true
 
         });

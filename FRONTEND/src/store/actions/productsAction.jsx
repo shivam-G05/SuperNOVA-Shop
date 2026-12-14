@@ -1,19 +1,42 @@
 import axios from 'axios';
+import { API_BASE } from "../../config";
 
-export const asyncgetproducts=async()=>{
-    try{
-        const res=await axios.get(`https://api.shivamg.me/api/products`,{
-            withCredentials:true
-        });
-        return(res.data.data);
-    }catch(err){
-        console.log(err);
+const PAGE_SIZE = 20; // backend caps every page at 20 items
+const MAX_PAGES = 15;
+
+/* Fetch the whole catalogue (the API returns at most 20 products per request). */
+export const asyncgetproducts = async () => {
+  const all = [];
+  try {
+    for (let page = 0; page < MAX_PAGES; page++) {
+      const res = await axios.get(`${API_BASE}/api/products`, {
+        params: { limit: PAGE_SIZE, skip: page * PAGE_SIZE },
+        withCredentials: true,
+      });
+      const batch = res.data?.data || [];
+      all.push(...batch);
+      if (batch.length < PAGE_SIZE) break;
     }
-}
+  } catch (err) {
+    console.error("Error fetching products:", err);
+  }
+  return all;
+};
+
+/* Fetch a single product by id. Returns null when it does not exist. */
+export const asyncgetproductbyid = async (id) => {
+  try {
+    const res = await axios.get(`${API_BASE}/api/products/${id}`, { withCredentials: true });
+    return res.data?.data || null;
+  } catch (err) {
+    console.error("Error fetching product:", err);
+    return null;
+  }
+};
 
 
 
-const BASE_URL = `https://api.shivamg.me/api/products`;
+const BASE_URL = `${API_BASE}/api/products`;
 
 /* ===============================
    Get all seller products
@@ -111,12 +134,13 @@ export const asyncdeleteProduct = async (productId) => {
 };
 export const asyncsearchproducts = async (query) => {
   try {
-    const res = await axios.get(
-      `https://api.shivamg.me/api/products/search?q=${query}`
-    );
-    return res.data.products;
+    const res = await axios.get(`${API_BASE}/api/products`, {
+      params: { q: query },
+      withCredentials: true,
+    });
+    return res.data?.data || [];
   } catch (err) {
-    console.log(err);
+    console.error(err);
+    return [];
   }
 };
-

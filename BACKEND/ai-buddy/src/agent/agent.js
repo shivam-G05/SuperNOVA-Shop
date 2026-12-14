@@ -42,7 +42,9 @@ const graph = new StateGraph(MessagesAnnotation)
         const response = await model.invoke(state.messages, { tools: [ tools.searchProduct, tools.addProductToCart ] })
 
 
-        state.messages.push(new AIMessage({ content: response.content, tool_calls: response.tool_calls }))
+        // Push the model's own message untouched: Gemini 2.5 requires the original function-call parts
+        // (incl. their thought_signature) to be sent back, rebuilding the message drops them -> HTTP 400.
+        state.messages.push(response)
 
         return state
 

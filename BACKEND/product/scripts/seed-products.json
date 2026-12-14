@@ -1,0 +1,1001 @@
+[
+  {
+    "title": "iPhone 13 Pro",
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "category": "Electronics",
+    "price": {
+      "amount": 91299,
+      "currency": "INR"
+    },
+    "stock": 56,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+        "id": "dummyjson-123-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+        "id": "dummyjson-123-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+        "id": "dummyjson-123-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/123"
+  },
+  {
+    "title": "Samsung Galaxy S10",
+    "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+    "category": "Electronics",
+    "price": {
+      "amount": 58099,
+      "currency": "INR"
+    },
+    "stock": 19,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+        "id": "dummyjson-133-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+        "id": "dummyjson-133-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+        "id": "dummyjson-133-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/133"
+  },
+  {
+    "title": "Apple MacBook Pro 14 Inch Space Grey",
+    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+    "category": "Electronics",
+    "price": {
+      "amount": 165999,
+      "currency": "INR"
+    },
+    "stock": 24,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+        "id": "dummyjson-78-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+        "id": "dummyjson-78-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+        "id": "dummyjson-78-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/78"
+  },
+  {
+    "title": "New DELL XPS 13 9300 Laptop",
+    "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+    "category": "Electronics",
+    "price": {
+      "amount": 124499,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+        "id": "dummyjson-82-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+        "id": "dummyjson-82-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+        "id": "dummyjson-82-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/82"
+  },
+  {
+    "title": "iPad Mini 2021 Starlight",
+    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+    "category": "Electronics",
+    "price": {
+      "amount": 41499,
+      "currency": "INR"
+    },
+    "stock": 47,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+        "id": "dummyjson-159-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+        "id": "dummyjson-159-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+        "id": "dummyjson-159-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/159"
+  },
+  {
+    "title": "Apple AirPods Max Silver",
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "category": "Electronics",
+    "price": {
+      "amount": 45599,
+      "currency": "INR"
+    },
+    "stock": 59,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+        "id": "dummyjson-101-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/101"
+  },
+  {
+    "title": "Apple Watch Series 4 Gold",
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "category": "Electronics",
+    "price": {
+      "amount": 28999,
+      "currency": "INR"
+    },
+    "stock": 33,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+        "id": "dummyjson-106-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+        "id": "dummyjson-106-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+        "id": "dummyjson-106-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/106"
+  },
+  {
+    "title": "Beats Flex Wireless Earphones",
+    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+    "category": "Electronics",
+    "price": {
+      "amount": 4099,
+      "currency": "INR"
+    },
+    "stock": 50,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+        "id": "dummyjson-107-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/107"
+  },
+  {
+    "title": "Apple HomePod Mini Cosmic Grey",
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "category": "Electronics",
+    "price": {
+      "amount": 8299,
+      "currency": "INR"
+    },
+    "stock": 27,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+        "id": "dummyjson-103-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/103"
+  },
+  {
+    "title": "Amazon Echo Plus",
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+    "category": "Electronics",
+    "price": {
+      "amount": 8299,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+        "id": "dummyjson-99-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+        "id": "dummyjson-99-1"
+      }
+    ],
+    "source": "https://dummyjson.com/products/99"
+  },
+  {
+    "title": "Nike Air Jordan 1 Red And Black",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "category": "Fashion",
+    "price": {
+      "amount": 12399,
+      "currency": "INR"
+    },
+    "stock": 7,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+        "id": "dummyjson-88-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+        "id": "dummyjson-88-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+        "id": "dummyjson-88-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/88"
+  },
+  {
+    "title": "Puma Future Rider Trainers",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "category": "Fashion",
+    "price": {
+      "amount": 7499,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+        "id": "dummyjson-90-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+        "id": "dummyjson-90-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+        "id": "dummyjson-90-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/90"
+  },
+  {
+    "title": "Calvin Klein Heel Shoes",
+    "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+    "category": "Fashion",
+    "price": {
+      "amount": 6599,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+        "id": "dummyjson-186-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+        "id": "dummyjson-186-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+        "id": "dummyjson-186-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/186"
+  },
+  {
+    "title": "Prada Women Bag",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "category": "Fashion",
+    "price": {
+      "amount": 49799,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+        "id": "dummyjson-174-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+        "id": "dummyjson-174-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+        "id": "dummyjson-174-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/174"
+  },
+  {
+    "title": "Heshe Women's Leather Bag",
+    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "category": "Fashion",
+    "price": {
+      "amount": 10799,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+        "id": "dummyjson-173-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+        "id": "dummyjson-173-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+        "id": "dummyjson-173-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/173"
+  },
+  {
+    "title": "Blue & Black Check Shirt",
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "category": "Fashion",
+    "price": {
+      "amount": 2499,
+      "currency": "INR"
+    },
+    "stock": 38,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
+        "id": "dummyjson-83-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
+        "id": "dummyjson-83-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
+        "id": "dummyjson-83-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/83"
+  },
+  {
+    "title": "Black Women's Gown",
+    "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+    "category": "Fashion",
+    "price": {
+      "amount": 10799,
+      "currency": "INR"
+    },
+    "stock": 25,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+        "id": "dummyjson-177-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+        "id": "dummyjson-177-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+        "id": "dummyjson-177-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/177"
+  },
+  {
+    "title": "Black Sun Glasses",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "category": "Fashion",
+    "price": {
+      "amount": 2499,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+        "id": "dummyjson-154-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+        "id": "dummyjson-154-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+        "id": "dummyjson-154-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/154"
+  },
+  {
+    "title": "Essence Mascara Lash Princess",
+    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    "category": "Beauty",
+    "price": {
+      "amount": 829,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+        "id": "dummyjson-1-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/1"
+  },
+  {
+    "title": "Red Lipstick",
+    "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+    "category": "Beauty",
+    "price": {
+      "amount": 1099,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+        "id": "dummyjson-4-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/4"
+  },
+  {
+    "title": "Chanel Coco Noir Eau De",
+    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "category": "Beauty",
+    "price": {
+      "amount": 10799,
+      "currency": "INR"
+    },
+    "stock": 58,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+        "id": "dummyjson-7-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+        "id": "dummyjson-7-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+        "id": "dummyjson-7-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/7"
+  },
+  {
+    "title": "Dior J'adore",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "category": "Beauty",
+    "price": {
+      "amount": 7499,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+        "id": "dummyjson-8-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+        "id": "dummyjson-8-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+        "id": "dummyjson-8-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/8"
+  },
+  {
+    "title": "Gucci Bloom Eau de",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "category": "Beauty",
+    "price": {
+      "amount": 6599,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+        "id": "dummyjson-10-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+        "id": "dummyjson-10-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+        "id": "dummyjson-10-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/10"
+  },
+  {
+    "title": "Olay Ultra Moisture Shea Butter Body Wash",
+    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "category": "Beauty",
+    "price": {
+      "amount": 1099,
+      "currency": "INR"
+    },
+    "stock": 34,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
+        "id": "dummyjson-119-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
+        "id": "dummyjson-119-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
+        "id": "dummyjson-119-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/119"
+  },
+  {
+    "title": "Annibale Colombo Sofa",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+    "category": "Home",
+    "price": {
+      "amount": 207499,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+        "id": "dummyjson-12-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+        "id": "dummyjson-12-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+        "id": "dummyjson-12-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/12"
+  },
+  {
+    "title": "Knoll Saarinen Executive Conference Chair",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+    "category": "Home",
+    "price": {
+      "amount": 41499,
+      "currency": "INR"
+    },
+    "stock": 26,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+        "id": "dummyjson-14-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+        "id": "dummyjson-14-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+        "id": "dummyjson-14-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/14"
+  },
+  {
+    "title": "Table Lamp",
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+    "category": "Home",
+    "price": {
+      "amount": 4099,
+      "currency": "INR"
+    },
+    "stock": 9,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+        "id": "dummyjson-47-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/47"
+  },
+  {
+    "title": "Plant Pot",
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "category": "Home",
+    "price": {
+      "amount": 1199,
+      "currency": "INR"
+    },
+    "stock": 59,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+        "id": "dummyjson-46-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+        "id": "dummyjson-46-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+        "id": "dummyjson-46-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/46"
+  },
+  {
+    "title": "Carbon Steel Wok",
+    "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+    "category": "Home",
+    "price": {
+      "amount": 2499,
+      "currency": "INR"
+    },
+    "stock": 40,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
+        "id": "dummyjson-52-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/52"
+  },
+  {
+    "title": "Boxed Blender",
+    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+    "category": "Home",
+    "price": {
+      "amount": 3299,
+      "currency": "INR"
+    },
+    "stock": 9,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+        "id": "dummyjson-51-0"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/2.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+        "id": "dummyjson-51-1"
+      },
+      {
+        "url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/3.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+        "id": "dummyjson-51-2"
+      }
+    ],
+    "source": "https://dummyjson.com/products/51"
+  },
+  {
+    "title": "Cricket Bat",
+    "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+    "category": "Sports",
+    "price": {
+      "amount": 2499,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+        "id": "dummyjson-143-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/143"
+  },
+  {
+    "title": "Football",
+    "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+    "category": "Sports",
+    "price": {
+      "amount": 1499,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp",
+        "id": "dummyjson-147-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/147"
+  },
+  {
+    "title": "Tennis Racket",
+    "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+    "category": "Sports",
+    "price": {
+      "amount": 4099,
+      "currency": "INR"
+    },
+    "stock": 6,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
+        "id": "dummyjson-152-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/152"
+  },
+  {
+    "title": "Basketball",
+    "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+    "category": "Sports",
+    "price": {
+      "amount": 1199,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+        "id": "dummyjson-140-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/140"
+  },
+  {
+    "title": "Nescafe Coffee",
+    "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+    "category": "Grocery",
+    "price": {
+      "amount": 659,
+      "currency": "INR"
+    },
+    "stock": 57,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
+        "id": "dummyjson-34-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/34"
+  },
+  {
+    "title": "Honey Jar",
+    "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+    "category": "Grocery",
+    "price": {
+      "amount": 579,
+      "currency": "INR"
+    },
+    "stock": 34,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp",
+        "id": "dummyjson-27-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/27"
+  },
+  {
+    "title": "Protein Powder",
+    "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+    "category": "Grocery",
+    "price": {
+      "amount": 1699,
+      "currency": "INR"
+    },
+    "stock": 60,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/thumbnail.webp",
+        "id": "dummyjson-36-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/36"
+  },
+  {
+    "title": "Rice",
+    "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+    "category": "Grocery",
+    "price": {
+      "amount": 499,
+      "currency": "INR"
+    },
+    "stock": 59,
+    "images": [
+      {
+        "url": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp",
+        "id": "dummyjson-38-0"
+      }
+    ],
+    "source": "https://dummyjson.com/products/38"
+  },
+  {
+    "title": "Atomic Habits – James Clear",
+    "description": "A practical, research-backed guide to building good habits and breaking bad ones through tiny daily improvements that compound over time.",
+    "category": "Books",
+    "price": {
+      "amount": 499,
+      "currency": "INR"
+    },
+    "stock": 40,
+    "images": [
+      {
+        "url": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+        "thumbnail": "https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg",
+        "id": "openlibrary-9780735211292"
+      }
+    ],
+    "source": "https://openlibrary.org/isbn/9780735211292"
+  },
+  {
+    "title": "The Alchemist – Paulo Coelho",
+    "description": "The international bestselling fable about Santiago, a young shepherd who journeys from Spain to the Egyptian pyramids in search of treasure and his personal legend.",
+    "category": "Books",
+    "price": {
+      "amount": 299,
+      "currency": "INR"
+    },
+    "stock": 55,
+    "images": [
+      {
+        "url": "https://covers.openlibrary.org/b/isbn/9780061122415-L.jpg",
+        "thumbnail": "https://covers.openlibrary.org/b/isbn/9780061122415-M.jpg",
+        "id": "openlibrary-9780061122415"
+      }
+    ],
+    "source": "https://openlibrary.org/isbn/9780061122415"
+  },
+  {
+    "title": "Clean Code – Robert C. Martin",
+    "description": "A handbook of agile software craftsmanship: principles, patterns and practices for writing readable, maintainable code, with real-world case studies.",
+    "category": "Books",
+    "price": {
+      "amount": 1099,
+      "currency": "INR"
+    },
+    "stock": 25,
+    "images": [
+      {
+        "url": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
+        "thumbnail": "https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg",
+        "id": "openlibrary-9780132350884"
+      }
+    ],
+    "source": "https://openlibrary.org/isbn/9780132350884"
+  },
+  {
+    "title": "Sapiens: A Brief History of Humankind – Yuval Noah Harari",
+    "description": "A sweeping narrative of how Homo sapiens conquered the world — from the cognitive revolution to the scientific revolution and beyond.",
+    "category": "Books",
+    "price": {
+      "amount": 549,
+      "currency": "INR"
+    },
+    "stock": 35,
+    "images": [
+      {
+        "url": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg",
+        "thumbnail": "https://covers.openlibrary.org/b/isbn/9780062316097-M.jpg",
+        "id": "openlibrary-9780062316097"
+      }
+    ],
+    "source": "https://openlibrary.org/isbn/9780062316097"
+  },
+  {
+    "title": "Deep Work – Cal Newport",
+    "description": "Rules for focused success in a distracted world: how to cultivate the ability to concentrate deeply and produce your best work.",
+    "category": "Books",
+    "price": {
+      "amount": 449,
+      "currency": "INR"
+    },
+    "stock": 30,
+    "images": [
+      {
+        "url": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+        "thumbnail": "https://covers.openlibrary.org/b/isbn/9781455586691-M.jpg",
+        "id": "openlibrary-9781455586691"
+      }
+    ],
+    "source": "https://openlibrary.org/isbn/9781455586691"
+  }
+]

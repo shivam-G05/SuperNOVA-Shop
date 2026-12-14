@@ -36,6 +36,17 @@ module.exports = async function () {
     }
   );
 
+  await subscribeToQueue("PRODUCT_SELLER_DASHBOARD.PRODUCT_STOCK_UPDATED", async ({ _id, stock }) => {
+    await productModel.findByIdAndUpdate(_id, { stock });
+  });
+
+  await subscribeToQueue(
+    "ORDER_SELLER_DASHBOARD.ORDER_UPDATED",
+    async ({ _id, status }) => {
+      await orderModel.findByIdAndUpdate(_id, { status });
+    }
+  );
+
   await subscribeToQueue(
     "PAYMENT_SELLER_DASHBOARD.PAYMENT_CREATED",
     async (payment) => {

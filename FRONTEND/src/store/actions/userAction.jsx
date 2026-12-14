@@ -1,8 +1,9 @@
 import axios from 'axios';
+import { API_BASE } from "../../config";
 
 export const asyncgetusers=async()=>{
     try{
-        const res=await axios.get(`https://api.shivamg.me/api/auth/me`,{
+        const res=await axios.get(`${API_BASE}/api/auth/me`,{
             withCredentials:true
         });
         
@@ -14,7 +15,7 @@ export const asyncgetusers=async()=>{
 }
 export const asynclogout = async () => {
     try {
-        const res = await axios.post(`https://api.shivamg.me/api/auth/logout`, {}, {
+        const res = await axios.post(`${API_BASE}/api/auth/logout`, {}, {
             withCredentials: true
         });
         // console.log('Logout successful:', res.data.message);

@@ -38,9 +38,10 @@ async function initSocketServer(httpServer){
     })
 
     io.on('connection',(socket)=>{
-        console.log(socket.user,socket.token);
+        console.log('AI Buddy connected:', socket.user?.username);
         socket.on('message',async(data)=>{
-            const agentResponse =await agent.invoke({
+            try {
+                const agentResponse =await agent.invoke({
                 messages:[
                     {
                         role:'user',
@@ -53,9 +54,14 @@ async function initSocketServer(httpServer){
                 }
             })
 
-            const lastMessage = agentResponse.messages[ agentResponse.messages.length - 1 ]
-
-            socket.emit('message', lastMessage.content)
+                const lastMessage = agentResponse.messages[ agentResponse.messages.length - 1 ]
+                const c = lastMessage.content
+                socket.emit('message', typeof c === 'string' ? c : (Array.isArray(c) ? c.map(p => p.text || '').join('') : String(c)))
+            } catch (err) {
+                // never let one failed LLM call crash the whole service
+                console.error('AI Buddy error:', err.message)
+                socket.emit('message', "Sorry, I hit a problem while thinking about that. Please try again in a moment.")
+            }
         })
 
 

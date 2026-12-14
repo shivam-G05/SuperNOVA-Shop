@@ -1,6 +1,7 @@
 import axios from 'axios';
+import { API_BASE } from "../../config";
 
-const BASE_URL = `https://api.shivamg.me/api/auth`;
+const BASE_URL = `${API_BASE}/api/auth`;
 
 
 export const asyncgetaddresses = async () => {

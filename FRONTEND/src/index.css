@@ -1,0 +1,64 @@
+/* ==========================================================================
+   SuperNOVA – global design tokens & base styles
+   ========================================================================== */
+:root {
+  --space-0: #03050f;
+  --space-1: #050816;
+  --space-2: #0b1024;
+  --glass: rgba(15, 23, 42, 0.62);
+  --glass-strong: rgba(15, 23, 42, 0.82);
+  --glass-border: rgba(148, 163, 184, 0.16);
+  --nova-cyan: #22d3ee;
+  --nova-violet: #8b5cf6;
+  --nova-pink: #f472b6;
+  --nova-gradient: linear-gradient(120deg, #22d3ee 0%, #6366f1 50%, #c084fc 100%);
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --header-h: 68px;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: auto; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: #e2e8f0;
+  background: var(--space-1);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.01em; }
+
+a { color: inherit; }
+
+::selection { background: rgba(99, 102, 241, 0.55); color: #fff; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--space-1); }
+::-webkit-scrollbar-thumb { background: linear-gradient(#334155, #1e293b); border-radius: 8px; border: 2px solid var(--space-1); }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+:focus-visible { outline: 2px solid var(--nova-cyan); outline-offset: 2px; }
+
+#root { position: relative; z-index: 1; min-height: 100vh; display: flex; flex-direction: column; }
+#root > main, .app-main { flex: 1 0 auto; }
+
+/* Shared helpers */
+.gradient-text {
+  background: var(--nova-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}

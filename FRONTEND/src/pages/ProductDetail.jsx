@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { asyncgetproducts } from '../store/actions/productsAction';
+import { asyncgetproductbyid } from '../store/actions/productsAction';
 import { asyncaddtocart } from '../store/actions/cartAction';
 import { asyncgetcartitems } from '../store/actions/cartAction';
 import { addReview, getReviews } from '../store/actions/reviewsAction';
@@ -36,12 +36,10 @@ const ProductDetail = () => {
     const fetchProductAndCart = async () => {
       try {
         setLoading(true);
-        const [products, cartItems] = await Promise.all([
-          asyncgetproducts(),
+        const [foundProduct, cartItems] = await Promise.all([
+          asyncgetproductbyid(id),
           asyncgetcartitems()
         ]);
-        
-        const foundProduct = products.find(p => p._id === id);
         
         if (foundProduct) {
           setProduct(foundProduct);

@@ -89,7 +89,7 @@ const CheckoutModal = ({ isOpen, onClose, cartTotal }) => {
 
   return (
     <div className="checkout-modal-overlay" onClick={onClose}>
-      <div className="checkout-modal-content" onClick={(e) => e.stopPropagation()}>
+      <div className="checkout-modal-content" data-lenis-prevent onClick={(e) => e.stopPropagation()}>
         <div className="checkout-modal-header">
           <h2>Select Shipping Address</h2>
           <button className="close-modal-btn" onClick={onClose}>

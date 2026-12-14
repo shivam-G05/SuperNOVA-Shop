@@ -1,0 +1,179 @@
+[
+  {
+    "price": {
+      "amount": 328,
+      "currency": "INR"
+    },
+    "_id": "6988aedfe4a4662a0b7edf08",
+    "category": "Home",
+    "title": "Machado Hybrid Hand-Sharpened Mongolian Viking Knife with Leather Sheath - Forged Boning Multipurpose Meat Cleaver Butcher Knives for Outdoor BBQ",
+    "description": "Exceptional Quality: Handcrafted with precision, the Machado Hybrid Viking Knife is forged for durability and reliability.\r\nVersatile Use: Whether you're camping, barbecuing, or butchering, this multipurpose cleaver excels in various tasks",
+    "seller": "6943851d5f04b30c2b6ce30c",
+    "images": [
+      {
+        "url": "https://ik.imagekit.io/i0f0zdqld/products/6a39dcaf-2635-4903-9da1-be8c855d7d97_aqdRoXx0A",
+        "thumbnail": "https://ik.imagekit.io/i0f0zdqld/tr:n-ik_ml_thumbnail/products/6a39dcaf-2635-4903-9da1-be8c855d7d97_aqdRoXx0A",
+        "id": "6988aedf5c7cd75eb8c3638f",
+        "_id": "6988aedfe4a4662a0b7edf09"
+      }
+    ],
+    "stock": 4,
+    "reviews": [
+      {
+        "user": "6943851d5f04b30c2b6ce30c",
+        "rating": 3,
+        "comment": "Kife is fine but the sheath ( he cover) is bad quality, the knife can cut it just by taking it out. no buckle clip too. The grip feels odd and the ring doesn't serve the purpose it's supposed to .",
+        "_id": "6988af7ce4a4662a0b7edf8b",
+        "createdAt": "2026-02-08T15:45:00.264Z",
+        "updatedAt": "2026-02-08T15:45:00.264Z"
+      }
+    ],
+    "createdAt": "2026-02-08T15:42:23.666Z",
+    "updatedAt": "2026-02-08T15:45:00.264Z",
+    "__v": 1
+  },
+  {
+    "price": {
+      "amount": 4499,
+      "currency": "INR"
+    },
+    "_id": "6ab15a18d97ca3b4ae82d656",
+    "category": "Electronics",
+    "title": "Nova Aurora Wireless Headphones (Midnight Blue)",
+    "description": "Active noise cancellation with 40-hour battery life, Bluetooth 5.3 multipoint pairing, and memory-foam ear cushions tuned for long listening sessions.",
+    "seller": "6ab158085a9323d56f888f63",
+    "images": [
+      {
+        "url": "https://ik.imagekit.io/i0f0zdqld/products/76145ff3-ee89-4442-991b-4d739a7e8b54_xsEfYuN_Sb",
+        "thumbnail": "https://ik.imagekit.io/i0f0zdqld/tr:n-ik_ml_thumbnail/products/76145ff3-ee89-4442-991b-4d739a7e8b54_xsEfYuN_Sb",
+        "id": "6ab15a17ead997d09a2e38cb",
+        "_id": "6ab15a19d97ca3b4ae82d657"
+      }
+    ],
+    "stock": 24,
+    "reviews": [],
+    "createdAt": "2026-09-21T16:23:53.513Z",
+    "updatedAt": "2026-09-21T16:23:53.513Z",
+    "__v": 0
+  },
+  {
+    "price": {
+      "amount": 2899,
+      "currency": "INR"
+    },
+    "_id": "6ab15a60d97ca3b4ae82d66e",
+    "category": "Fashion",
+    "title": "Nova Trail 28L Weatherproof Backpack",
+    "description": "Ripstop nylon shell with a padded 16-inch laptop sleeve, YKK water-resistant zips, and a ventilated back panel built for daily commutes and weekend trips.",
+    "seller": "6ab158085a9323d56f888f63",
+    "images": [
+      {
+        "url": "https://ik.imagekit.io/i0f0zdqld/products/4e68de6d-1961-4698-a778-3de493849e62_ZwKBhr2fF",
+        "thumbnail": "https://ik.imagekit.io/i0f0zdqld/tr:n-ik_ml_thumbnail/products/4e68de6d-1961-4698-a778-3de493849e62_ZwKBhr2fF",
+        "id": "6ab15a5fead997d09a2fa4eb",
+        "_id": "6ab15a60d97ca3b4ae82d66f"
+      }
+    ],
+    "stock": 18,
+    "reviews": [],
+    "createdAt": "2026-09-21T16:25:04.313Z",
+    "updatedAt": "2026-09-21T16:25:04.313Z",
+    "__v": 0
+  },
+  {
+    "price": {
+      "amount": 1799,
+      "currency": "INR"
+    },
+    "_id": "6ab15a6ad97ca3b4ae82d671",
+    "category": "Home",
+    "title": "Nova Halo Smart Desk Lamp",
+    "description": "Tunable white LED from 2700K to 6500K with five brightness steps, a built-in USB-C charging port, and a 60-minute focus timer for late-night work.",
+    "seller": "6ab158085a9323d56f888f63",
+    "images": [
+      {
+        "url": "https://ik.imagekit.io/i0f0zdqld/products/51f8ff9b-adec-4e24-8dba-e20befa5127a_pEJvANfVV",
+        "thumbnail": "https://ik.imagekit.io/i0f0zdqld/tr:n-ik_ml_thumbnail/products/51f8ff9b-adec-4e24-8dba-e20befa5127a_pEJvANfVV",
+        "id": "6ab15a69ead997d09a2fe05a",
+        "_id": "6ab15a6ad97ca3b4ae82d672"
+      }
+    ],
+    "stock": 32,
+    "reviews": [],
+    "createdAt": "2026-09-21T16:25:14.396Z",
+    "updatedAt": "2026-09-21T16:25:14.396Z",
+    "__v": 0
+  },
+  {
+    "price": {
+      "amount": 4499,
+      "currency": "INR"
+    },
+    "_id": "6ab15a18d97ca3b4ae82d656",
+    "category": "Electronics",
+    "title": "Nova Aurora Wireless Headphones (Midnight Blue)",
+    "description": "Active noise cancellation with 40-hour battery life, Bluetooth 5.3 multipoint pairing, and memory-foam ear cushions tuned for long listening sessions.",
+    "seller": "6ab158085a9323d56f888f63",
+    "images": [
+      {
+        "url": "https://ik.imagekit.io/i0f0zdqld/products/76145ff3-ee89-4442-991b-4d739a7e8b54_xsEfYuN_Sb",
+        "thumbnail": "https://ik.imagekit.io/i0f0zdqld/tr:n-ik_ml_thumbnail/products/76145ff3-ee89-4442-991b-4d739a7e8b54_xsEfYuN_Sb",
+        "id": "6ab15a17ead997d09a2e38cb",
+        "_id": "6ab15a19d97ca3b4ae82d657"
+      }
+    ],
+    "stock": 24,
+    "reviews": [],
+    "createdAt": "2026-09-21T16:23:53.513Z",
+    "updatedAt": "2026-09-21T16:23:53.513Z",
+    "__v": 0
+  },
+  {
+    "price": {
+      "amount": 2899,
+      "currency": "INR"
+    },
+    "_id": "6ab15a60d97ca3b4ae82d66e",
+    "category": "Fashion",
+    "title": "Nova Trail 28L Weatherproof Backpack",
+    "description": "Ripstop nylon shell with a padded 16-inch laptop sleeve, YKK water-resistant zips, and a ventilated back panel built for daily commutes and weekend trips.",
+    "seller": "6ab158085a9323d56f888f63",
+    "images": [
+      {
+        "url": "https://ik.imagekit.io/i0f0zdqld/products/4e68de6d-1961-4698-a778-3de493849e62_ZwKBhr2fF",
+        "thumbnail": "https://ik.imagekit.io/i0f0zdqld/tr:n-ik_ml_thumbnail/products/4e68de6d-1961-4698-a778-3de493849e62_ZwKBhr2fF",
+        "id": "6ab15a5fead997d09a2fa4eb",
+        "_id": "6ab15a60d97ca3b4ae82d66f"
+      }
+    ],
+    "stock": 18,
+    "reviews": [],
+    "createdAt": "2026-09-21T16:25:04.313Z",
+    "updatedAt": "2026-09-21T16:25:04.313Z",
+    "__v": 0
+  },
+  {
+    "price": {
+      "amount": 1799,
+      "currency": "INR"
+    },
+    "_id": "6ab15a6ad97ca3b4ae82d671",
+    "category": "Home",
+    "title": "Nova Halo Smart Desk Lamp",
+    "description": "Tunable white LED from 2700K to 6500K with five brightness steps, a built-in USB-C charging port, and a 60-minute focus timer for late-night work.",
+    "seller": "6ab158085a9323d56f888f63",
+    "images": [
+      {
+        "url": "https://ik.imagekit.io/i0f0zdqld/products/51f8ff9b-adec-4e24-8dba-e20befa5127a_pEJvANfVV",
+        "thumbnail": "https://ik.imagekit.io/i0f0zdqld/tr:n-ik_ml_thumbnail/products/51f8ff9b-adec-4e24-8dba-e20befa5127a_pEJvANfVV",
+        "id": "6ab15a69ead997d09a2fe05a",
+        "_id": "6ab15a6ad97ca3b4ae82d672"
+      }
+    ],
+    "stock": 32,
+    "reviews": [],
+    "createdAt": "2026-09-21T16:25:14.396Z",
+    "updatedAt": "2026-09-21T16:25:14.396Z",
+    "__v": 0
+  }
+]

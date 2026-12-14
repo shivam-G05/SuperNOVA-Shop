@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { io } from "socket.io-client";
 import "./AIBuddy.css";
+import { API_BASE } from "../config";
+import { useAuth } from "../context/AuthContext";
 
 const AIBuddy = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -8,26 +10,12 @@ const AIBuddy = () => {
   const [inputMessage, setInputMessage] = useState("");
   const [isConnected, setIsConnected] = useState(false);
   const [isTyping, setIsTyping] = useState(false);
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const { user } = useAuth();
+  const isAuthenticated = Boolean(user);
   const [showAuthWarning, setShowAuthWarning] = useState(false);
   
   const socketRef = useRef(null);
   const messagesEndRef = useRef(null);
-  const authCheckIntervalRef = useRef(null);
-
-  // Check if token exists in cookies
-  const checkAuth = async () => {
-  try {
-    const res = await fetch(`https://api.shivamg.me/api/auth/me`, {
-      credentials: "include",
-    });
-
-    return res.ok;
-  } catch (err) {
-    return false;
-  }
-};
-
 
   // Initialize or reinitialize socket connection
   const initializeSocket = () => {
@@ -39,7 +27,7 @@ const AIBuddy = () => {
 
     console.log('Initializing socket connection...');
     
-    socketRef.current = io('https://api.shivamg.me/api/ai', {
+    socketRef.current = io(API_BASE || undefined, {
       withCredentials: true,
       transports: ["websocket", "polling"],
       reconnection: true,
@@ -91,46 +79,23 @@ const AIBuddy = () => {
     });
   };
 
-  // Initial auth check and socket setup
+  // Connect when the user logs in, disconnect when they log out (auth state comes from AuthContext – no polling)
   useEffect(() => {
-  (async () => {
-    const hasToken = await checkAuth();
-    setIsAuthenticated(hasToken);
-
-    if (hasToken) {
+    if (user) {
       initializeSocket();
+    } else {
+      socketRef.current?.disconnect();
+      socketRef.current = null;
+      setIsConnected(false);
+      setIsOpen(false);
+      setMessages([]);
     }
-  })();
-
-  return () => {
-    socketRef.current?.disconnect();
-    clearInterval(authCheckIntervalRef.current);
-  };
-}, []);
-
-
-  // Periodic auth check
-  useEffect(() => {
-  authCheckIntervalRef.current = setInterval(async () => {
-    const hasToken = await checkAuth();
-
-    if (hasToken !== isAuthenticated) {
-      setIsAuthenticated(hasToken);
-
-      if (hasToken) {
-        initializeSocket();
-      } else {
-        socketRef.current?.disconnect();
-        socketRef.current = null;
-        setIsConnected(false);
-        setMessages([]);
-      }
-    }
-  }, 3000); // every 3s (1s is too aggressive)
-
-  return () => clearInterval(authCheckIntervalRef.current);
-}, [isAuthenticated]);
-
+    return () => {
+      socketRef.current?.disconnect();
+      socketRef.current = null;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [user?.id ?? user?._id ?? Boolean(user)]);
 
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -217,11 +182,11 @@ const AIBuddy = () => {
           </button>
         </div>
 
-        <div className="chat-messages">
+        <div className="chat-messages" data-lenis-prevent>
           {messages.map((msg, index) => (
             <div key={index} className={`message ${msg.type}`}>
               <div className="message-content">
-                <p>{msg.content}</p>
+                <p>{String(msg.content).split(/(\*\*[^*]+\*\*)/g).map((part, i) => part.startsWith("**") && part.endsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part)}</p>
                 <span className="message-time">{formatTime(msg.timestamp)}</span>
               </div>
             </div>

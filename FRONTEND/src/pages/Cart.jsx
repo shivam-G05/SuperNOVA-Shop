@@ -6,8 +6,9 @@ import {
   asyncupdatecartitems,
   asyncdeletecartitem,
 } from "../store/actions/cartAction";
-import { asyncgetproducts } from "../store/actions/productsAction";
+import { asyncgetproductbyid } from "../store/actions/productsAction";
 import CheckoutModal from "../components/CheckoutModal";
+import { formatPrice } from "../lib/format";
 import "./Cart.css";
 
 const Cart = () => {
@@ -31,14 +32,16 @@ const Cart = () => {
       setLoading(true);
       setError(null);
 
-      const [items, products] = await Promise.all([
-        asyncgetcartitems(),
-        asyncgetproducts(),
-      ]);
+      const items = await asyncgetcartitems();
 
-      if (!items || !products) {
+      if (!items) {
         throw new Error("Failed to fetch data");
       }
+
+      // Load only the products that are actually in the cart
+      const uniqueIds = [...new Set(items.map((item) => item.productId))];
+      const fetched = await Promise.all(uniqueIds.map((pid) => asyncgetproductbyid(pid)));
+      const products = fetched.filter(Boolean);
 
       const enrichedCartItems = items
         .map((item) => {
@@ -134,10 +137,6 @@ const removeItem = async (itemId, productId) => {
     }, 0);
   };
 
-  const formatPrice = (amount, currency = "INR") => {
-    const symbols = { USD: "$", INR: "₹", EUR: "€" };
-    return `${symbols[currency] || currency} ${amount.toFixed(2)}`;
-  };
 
   // Show loading while checking auth
   if (authLoading || loading) {
@@ -235,6 +234,14 @@ const removeItem = async (itemId, productId) => {
                       +
                     </button>
                   </div>
+
+                  <button
+                    className="remove-item-btn"
+                    onClick={() => removeItem(item._id, item.productId)}
+                    disabled={isUpdating}
+                  >
+                    Remove
+                  </button>
 
                   <p
                     className="stock-info"

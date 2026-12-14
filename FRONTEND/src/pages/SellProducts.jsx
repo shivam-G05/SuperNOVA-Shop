@@ -31,20 +31,19 @@ const SellProducts = () => {
   const [imagePreview, setImagePreview] = useState([]);
   
   const fetchProducts = async () => {
-  setLoading(true);
-  try {
-    const data = await asyncgetSellerProducts();
-    setProducts(data || []);
-  } catch (err) {
-    console.log(err);
-    setProducts([]);
-  }
-  setLoading(false);
+    try {
+      const data = await asyncgetSellerProducts();
+      setProducts(data || []);
+    } catch (err) {
+      console.log(err);
+      setProducts([]);
+    }
+    setLoading(false);
   };
-
 
   useEffect(() => {
     if (user?.role === 'seller') {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       fetchProducts();
     } else {
       setLoading(false);

@@ -142,10 +142,10 @@ async function deleteProduct(req, res) {
     if (!product) {
         return res.status(404).json({ message: 'Product not found' });
     }
-    await publishToQueue("PRODUCT_SELLER_DASHBOARD.PRODUCT_DELETED", product);
     if (product.seller.toString() !== req.user.id) {
         return res.status(403).json({ message: 'Forbidden: You can only delete your own products' });
     }
+    await publishToQueue("PRODUCT_SELLER_DASHBOARD.PRODUCT_DELETED", product);
 
     await productModel.findOneAndDelete({ _id: id });
     return res.status(200).json({ message: 'Product deleted' });
@@ -156,7 +156,7 @@ async function getProductsBySeller(req, res) {
 
     const { skip = 0, limit = 20 } = req.query;
 
-    const products = await productModel.find({ seller: seller.id }).skip(skip).limit(Math.min(limit, 20));
+    const products = await productModel.find({ seller: seller.id }).skip(Number(skip)).limit(Math.min(Number(limit), 20));
 
     return res.status(200).json({ data: products });
 }

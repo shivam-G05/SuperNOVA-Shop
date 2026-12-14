@@ -18,6 +18,7 @@ A full-stack **e-commerce microservices application** built with React, Node.js,
 
 - **Frontend:** [https://supernova-4suf.onrender.com](https://supernova-4suf.onrender.com)
 - **Backend API:** [https://api.shivamg.me](https://api.shivamg.me)
+- **Self-hosted build:** the same React build is served by nginx on the EC2 box (see `deploy/`)
 
 ---
 
@@ -60,6 +61,9 @@ A full-stack **e-commerce microservices application** built with React, Node.js,
 | React Router v6 | Client-side routing |
 | Axios | HTTP requests |
 | Socket.io Client | Real-time communication |
+| GSAP + ScrollTrigger | Page transitions, hero intro, scroll reveals, 3D card tilt |
+| Three.js (WebGL) | Animated star-field background + shader-based hero "nova" |
+| Lenis | Smooth scrolling (synced with ScrollTrigger) |
 | CSS3 | Styling with CSS variables |
 | Vite | Build tool |
 
@@ -544,3 +548,19 @@ MIT
 <div align="center">
   Made with ❤️ by Shivam Goel
 </div>
+
+
+---
+
+## 🚢 Deploying the frontend to EC2
+
+`deploy/nginx-supernova.conf` serves the React build **and** proxies the API from one origin (`https://api.shivamg.me`):
+
+```bash
+./deploy/deploy.sh /path/to/SuperNOVA.pem   # builds FRONTEND, uploads to /var/www/supernova, reloads nginx
+```
+
+The frontend picks its API base URL automatically (`FRONTEND/src/config.js`): same-origin on `api.shivamg.me` / `localhost` (Vite proxies `/api`), the public API anywhere else (e.g. Render). Override with `VITE_API_URL`.
+
+### Seeding real products
+`BACKEND/product/scripts/seed-products.js` (+ `seed-products.json`) replaces demo data with real catalogue entries; see the header of the script for usage.
