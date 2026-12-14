@@ -147,7 +147,10 @@ const OrderDetail = () => {
   if (loading) {
     return (
       <div className="order-detail-container">
-        <div className="loading-spinner">Loading order details...</div>
+        <div className="od-loading">
+          <span className="od-spinner" aria-hidden="true"></span>
+          <p>Loading order details...</p>
+        </div>
       </div>
     );
   }

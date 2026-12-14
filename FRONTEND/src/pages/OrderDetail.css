@@ -25,7 +25,32 @@
   color: #667eea;
 }
 
-.loading-spinner,
+/* own class names: the generic .loading-spinner is styled as a 50px ring
+   by Profile.css / SellerDashboard.css, which squashed this text into a spinning bar */
+.od-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 50vh;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
+.od-spinner {
+  width: 44px;
+  height: 44px;
+  border: 4px solid rgba(148, 163, 184, 0.2);
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: od-spin 0.9s linear infinite;
+}
+
+@keyframes od-spin {
+  to { transform: rotate(360deg); }
+}
+
 .error-message {
   text-align: center;
   padding: 60px 20px;
